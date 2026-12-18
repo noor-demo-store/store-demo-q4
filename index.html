@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOOR — Aurora, order on WhatsApp</title>
+<meta name="description" content="Pick a size, set a quantity, and the order opens in WhatsApp with the message written.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/">NOOR</a>
+  <span class="tag">Order on WhatsApp</span>
+</header>
+
+<main>
+  <div class="stage">
+    <canvas id="tt"></canvas>
+    <span class="hint">Drag to turn</span>
+  </div>
+
+  <section class="panel">
+    <h1>Aurora</h1>
+    <p class="sub">Eau de parfum · green floral</p>
+    <p class="lede">Orange blossom, kiwi and wild strawberry over white flowers and musk.</p>
+
+    <div class="row">
+      <span class="label">Size</span>
+      <div class="chips" id="sizes"></div>
+    </div>
+
+    <div class="row">
+      <span class="label">Quantity</span>
+      <div class="stepper">
+        <button id="minus" aria-label="One less">−</button>
+        <span id="qty">1</span>
+        <button id="plus" aria-label="One more">+</button>
+      </div>
+    </div>
+
+    <div class="total">
+      <span>Total</span>
+      <strong id="total">$56.00</strong>
+    </div>
+
+    <a class="btn" id="wa" href="#">Order on WhatsApp</a>
+    <p class="fine">Demo store. Nothing is charged here: the button opens WhatsApp with the order written out, and you send it yourself.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

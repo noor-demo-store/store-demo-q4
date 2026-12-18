@@ -1,0 +1,32 @@
+:root{--ink:#0b0e09;--paper:#e9e6dc;--line:rgba(233,230,220,.16);--green:#c9e88a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:var(--paper);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.brand{color:inherit;text-decoration:none;letter-spacing:.34em;font-size:13px;font-weight:600}
+.tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.55}
+.stage{position:relative;height:56vh;min-height:360px;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(60% 50% at 50% 45%,rgba(150,180,110,.20),transparent 70%)}
+#tt{width:100%;height:100%;display:block;touch-action:pan-y}
+.hint{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:10.5px;letter-spacing:.26em;
+  text-transform:uppercase;opacity:.45}
+.panel{padding:8px 20px 48px;max-width:520px;margin:0 auto}
+h1{margin:0;font-family:Georgia,serif;font-weight:400;font-size:40px;letter-spacing:.01em}
+.sub{margin:6px 0 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.55}
+.lede{margin:16px 0 0;font-size:15px;line-height:1.6;color:rgba(233,230,220,.75)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
+.label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.55}
+.chips{display:flex;gap:8px}
+.chip{padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;
+  font-size:13px;cursor:pointer}
+.chip.on{background:var(--paper);color:#0b0e09;border-color:var(--paper)}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;
+  color:inherit;font-size:17px;line-height:1;cursor:pointer}
+#qty{min-width:20px;text-align:center;font-variant-numeric:tabular-nums}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:26px;padding-top:18px;
+  border-top:1px solid var(--line);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.total strong{font-size:22px;letter-spacing:0}
+.btn{display:block;margin-top:20px;padding:17px 20px;border-radius:999px;background:var(--green);color:#0b0e09;
+  text-align:center;text-decoration:none;font-size:15px;font-weight:600}
+.fine{margin:16px 0 0;font-size:11.5px;line-height:1.6;opacity:.45}

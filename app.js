@@ -15,7 +15,7 @@
     var ctx=canvas.getContext('2d');
     var k=((Math.round(idx)%PER)+PER)%PER;
     var sx=(k%COLS)*FW, sy=Math.floor(k/COLS)*FH;
-    var s=Math.max(canvas.width/FW, canvas.height/FH);
+    var s=Math.min(canvas.width/FW, canvas.height/FH);
     var dw=FW*s, dh=FH*s;
     ctx.clearRect(0,0,canvas.width,canvas.height);
     ctx.drawImage(img,sx,sy,FW,FH,(canvas.width-dw)/2,(canvas.height-dh)/2,dw,dh);
